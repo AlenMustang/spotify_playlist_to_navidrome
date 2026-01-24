@@ -23,7 +23,7 @@ It fetches songs from a public Spotify playlist, uses "Smart Search" to find the
 
 1.  Clone this repository:
     ```bash
-    git clone [https://github.com/yourusername/spotify-to-navidrome.git](https://github.com/yourusername/spotify-to-navidrome.git)
+    git clone https://github.com/AlenMustang/spotify_playlist_to_navidrome.git
     cd spotify-to-navidrome
     ```
 
